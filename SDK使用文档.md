@@ -1,5 +1,3 @@
-# SDK使用文档
-
 1. 导入SDK
 
 ```objective-c
