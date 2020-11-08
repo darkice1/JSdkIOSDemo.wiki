@@ -1,5 +1,3 @@
-# SDK-导入
-
 ## CocoaPoads
 
 可通过 [CocoaPods](https://cocoapods.org) 安装，只需在 `Podfile` 文件添加以下命令
