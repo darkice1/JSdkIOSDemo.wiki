@@ -6,6 +6,11 @@
 pod 'JyAdFramework'
 ```
 
+然后在工程文件夹执行:
+```ruby
+pod install --repo-update
+```
+
 ### 手动安装
 
 1. 手动下载SDK，导入工程。
